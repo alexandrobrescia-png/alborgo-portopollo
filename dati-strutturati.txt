@@ -1,0 +1,91 @@
+Incolla ciascun blocco dentro <head> della pagina indicata. Per EN e DE copia lo stesso blocco.
+
+=== HOME (index.html, /en/, /de/) ===
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LodgingBusiness",
+  "name": "Case vacanza Al Borgo",
+  "url": "https://alborgo-portopollo.it/",
+  "image": "https://alborgo-portopollo.it/img/borgo-1.jpg",
+  "telephone": "+393932094189",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Porto Pollo",
+    "addressRegion": "Sardegna",
+    "addressCountry": "IT"
+  }
+}
+</script>
+
+=== CASA LORY (casa-lory.html e versioni EN/DE) ===
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Accommodation",
+  "name": "Casa Lory - Case vacanza Al Borgo",
+  "url": "https://alborgo-portopollo.it/casa-lory.html",
+  "image": "https://alborgo-portopollo.it/img/lory-01.jpg",
+  "floorSize": {
+    "@type": "QuantitativeValue",
+    "value": 90,
+    "unitCode": "MTK"
+  },
+  "numberOfBedrooms": 2,
+  "numberOfBathroomsTotal": 2,
+  "identifier": "IT090054C2000Q9459",
+  "containedInPlace": {
+    "@type": "LodgingBusiness",
+    "name": "Case vacanza Al Borgo",
+    "url": "https://alborgo-portopollo.it/"
+  }
+}
+</script>
+
+=== CASA ALE (casa-ale.html e versioni EN/DE) ===
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Accommodation",
+  "name": "Casa Ale - Case vacanza Al Borgo",
+  "url": "https://alborgo-portopollo.it/casa-ale.html",
+  "image": "https://alborgo-portopollo.it/img/ale-01.jpg",
+  "floorSize": {
+    "@type": "QuantitativeValue",
+    "value": 70,
+    "unitCode": "MTK"
+  },
+  "numberOfBedrooms": 2,
+  "numberOfBathroomsTotal": 1,
+  "identifier": "IT090054C2000Q9457",
+  "containedInPlace": {
+    "@type": "LodgingBusiness",
+    "name": "Case vacanza Al Borgo",
+    "url": "https://alborgo-portopollo.it/"
+  }
+}
+</script>
+
+=== ALCOVA (alcova.html e versioni EN/DE) ===
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Accommodation",
+  "name": "Alcova in piazza - Case vacanza Al Borgo",
+  "url": "https://alborgo-portopollo.it/alcova.html",
+  "image": "https://alborgo-portopollo.it/img/alcova-01.jpg",
+  "floorSize": {
+    "@type": "QuantitativeValue",
+    "value": 40,
+    "unitCode": "MTK"
+  },
+  "numberOfBedrooms": 1,
+  "numberOfBathroomsTotal": 1,
+  "identifier": "IT090054C2000Q9456",
+  "containedInPlace": {
+    "@type": "LodgingBusiness",
+    "name": "Case vacanza Al Borgo",
+    "url": "https://alborgo-portopollo.it/"
+  }
+}
+</script>
